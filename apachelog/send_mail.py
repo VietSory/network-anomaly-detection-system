@@ -31,11 +31,11 @@ def send_alert_email(
         msg = MIMEMultipart()
         msg['From'] = sender_email
         msg['To'] = recipient_email
-        msg['Subject'] = f"[ALERT] Phát hiện bất thường trong log Apache - {log_info['ip']}"
+        msg['Subject'] = f"[ALERT] Phát hiện bất thường - {log_info['ip']}"
 
         # Tạo nội dung email
         body = f"""
-        Phát hiện bất thường trong log Apache!
+        Phát hiện bất thường!
         
         Chi tiết:
         - IP: {log_info['ip']}

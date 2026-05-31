@@ -1,0 +1,229 @@
+timestamp_iso,host,seq,device,cisco_timestamp,event_code,message,hour,host_enc,device_enc,event_code_enc
+2025-11-15 08:00:01+00:00,r1,1,R1,Nov 15 08:00:00.111,%TEST-5-NORMAL,link up,8,2,2,7
+2025-11-15 08:01:01+00:00,r1,2,R1,Nov 15 08:01:00.222,%TEST-5-NORMAL,interface up,8,2,2,7
+2025-11-15 08:00:01+00:00,r1,1,R1,Nov 15 08:00:00.111,%TEST-5-NORMAL,link up,8,2,2,7
+2025-11-15 08:01:01+00:00,r1,2,R1,Nov 15 08:01:00.222,%TEST-5-NORMAL,interface up,8,2,2,7
+2025-11-15 08:00:01+00:00,r1,1,R1,Nov 15 08:00:00.111,%TEST-5-NORMAL,link up,8,2,2,7
+2025-11-15 08:01:01+00:00,r1,2,R1,Nov 15 08:01:00.222,%TEST-5-NORMAL,interface up,8,2,2,7
+2025-11-15 08:00:01+00:00,r1,1,R1,Nov 15 08:00:00.111,%TEST-5-NORMAL,link up,8,2,2,7
+2025-11-15 08:01:01+00:00,r1,2,R1,Nov 15 08:01:00.222,%TEST-5-NORMAL,interface up,8,2,2,7
+2025-11-15 08:00:01+00:00,r1,1,R1,Nov 15 08:00:00.111,%TEST-5-NORMAL,link up,8,2,2,7
+2025-11-15 08:01:01+00:00,r1,2,R1,Nov 15 08:01:00.222,%TEST-5-NORMAL,interface up,8,2,2,7
+2025-11-15 08:00:01+00:00,r1,1,R1,Nov 15 08:00:00.111,%TEST-5-NORMAL,link up,8,2,2,7
+2025-11-15 08:01:01+00:00,r1,2,R1,Nov 15 08:01:00.222,%TEST-5-NORMAL,interface up,8,2,2,7
+2025-11-15 08:00:01+00:00,r1,1,R1,Nov 15 08:00:00.111,%TEST-5-NORMAL,link up,8,2,2,7
+2025-11-15 08:01:01+00:00,r1,2,R1,Nov 15 08:01:00.222,%TEST-5-NORMAL,interface up,8,2,2,7
+2025-11-15 08:00:01+00:00,r1,1,R1,Nov 15 08:00:00.111,%TEST-5-NORMAL,link up,8,2,2,7
+2025-11-15 08:01:01+00:00,r1,2,R1,Nov 15 08:01:00.222,%TEST-5-NORMAL,interface up,8,2,2,7
+2025-11-15 08:01:01+00:00,r1,2,R1,Nov 15 08:01:00.222,%TEST-5-NORMAL,interface up,8,2,2,7
+2025-11-15 08:01:01+00:00,r1,2,R1,Nov 15 08:01:00.222,%TEST-5-NORMAL,interface up,8,2,2,7
+2025-11-15 08:01:01+00:00,r1,2,R1,Nov 15 08:01:00.222,%TEST-5-NORMAL,interface up,8,2,2,7
+2025-11-15 08:01:01+00:00,r1,2,R1,Nov 15 08:01:00.222,%TEST-5-NORMAL,interface up,8,2,2,7
+2025-11-15 08:01:01+00:00,r1,2,R1,Nov 15 08:01:00.222,%TEST-5-NORMAL,interface up,8,2,2,7
+2025-11-15 08:01:01+00:00,r1,2,R1,Nov 15 08:01:00.222,%TEST-5-NORMAL,interface up,8,2,2,7
+2025-11-15 08:01:01+00:00,r1,2,R1,Nov 15 08:01:00.222,%TEST-5-NORMAL,interface up,8,2,2,7
+2025-11-15 08:10:01+00:00,r1,101,R1,Nov 15 08:10:00.333,%TEST-5-CRITICAL,interface down,8,2,2,6
+2025-11-15 08:01:01+00:00,r1,2,R1,Nov 15 08:01:00.222,%TEST-5-NORMAL,interface up,8,2,2,7
+2025-11-15 08:10:01+00:00,r1,101,R1,Nov 15 08:10:00.333,%TEST-5-CRITICAL,interface down,8,2,2,6
+2025-11-15 08:10:01+00:00,r1,101,R1,Nov 15 08:10:00.333,%TEST-5-CRITICAL,interface down,8,2,2,6
+2025-11-16 08:25:59.658745+00:00,r1,39,R1,Nov 16 08:25:58.615,%SYS-2-LOGMSG,Message from 0(): 7 ABC_TEST_FROM_ROUTER,8,2,2,4
+2025-11-16 08:26:07.776547+00:00,r1,40,R1,Nov 16 08:26:06.751,%SYS-2-LOGMSG,Message from 0(): 7 ABC_TEST_FROM_ROUTER,8,2,2,4
+2025-11-16 08:26:42.298453+00:00,r1,41,R1,Nov 16 08:26:41.335,%LINK-5-CHANGED,"Interface FastEthernet1/0, changed state to administratively down",8,2,2,2
+2025-11-16 08:26:42.298453+00:00,r1,42,R1,Nov 16 08:26:42.335,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet1/0, changed state to down",8,2,2,0
+2025-11-16 08:26:55.378143+00:00,r1,43,R1,Nov 16 08:26:54.427,%LINK-3-UPDOWN,"Interface FastEthernet1/0, changed state to up",8,2,2,1
+2025-11-16 08:26:55.378143+00:00,r1,44,R1,Nov 16 08:26:55.427,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet1/0, changed state to up",8,2,2,0
+2025-11-17 17:41:13.648139+00:00,r1,21,R1,Nov 17 17:41:13.075,%LINK-5-CHANGED,"Interface FastEthernet2/1, changed state to administratively down",17,2,2,2
+2025-11-17 17:41:13.648139+00:00,r1,22,R1,Nov 17 17:41:14.075,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet2/1, changed state to down",17,2,2,0
+2025-11-17 17:43:00.229999+00:00,r1,21,R1,Nov 17 17:42:59.243,%LINK-5-CHANGED,"Interface FastEthernet2/1, changed state to administratively down",17,2,2,2
+2025-11-17 17:43:00.229999+00:00,r1,22,R1,Nov 17 17:43:00.243,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet2/1, changed state to down",17,2,2,0
+2025-11-17 17:43:05.742118+00:00,iou1,27,IOU1,Nov 17 17:43:06.023,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Ethernet0/0, changed state to up",17,0,0,0
+2025-11-17 17:43:05.742118+00:00,iou1,28,IOU1,Nov 17 17:43:06.023,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Ethernet0/1, changed state to up",17,0,0,0
+2025-11-17 17:43:05.742620+00:00,iou1,29,IOU1,Nov 17 17:43:06.023,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Ethernet0/2, changed state to up",17,0,0,0
+2025-11-17 17:43:05.742620+00:00,iou1,30,IOU1,Nov 17 17:43:06.023,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Ethernet0/3, changed state to down",17,0,0,0
+2025-11-17 17:43:05.742620+00:00,iou1,31,IOU1,Nov 17 17:43:06.023,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Ethernet1/0, changed state to down",17,0,0,0
+2025-11-17 17:43:05.742620+00:00,iou1,32,IOU1,Nov 17 17:43:06.023,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Ethernet1/1, changed state to down",17,0,0,0
+2025-11-17 17:43:05.742620+00:00,iou1,33,IOU1,Nov 17 17:43:06.023,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Ethernet1/2, changed state to down",17,0,0,0
+2025-11-17 17:43:05.742620+00:00,iou1,34,IOU1,Nov 17 17:43:06.023,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Ethernet1/3, changed state to down",17,0,0,0
+2025-11-17 17:43:05.742620+00:00,iou1,35,IOU1,Nov 17 17:43:06.023,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial2/0, changed state to down",17,0,0,0
+2025-11-17 17:43:05.742620+00:00,iou1,36,IOU1,Nov 17 17:43:06.023,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial2/1, changed state to down",17,0,0,0
+2025-11-17 17:43:05.762431+00:00,iou2,27,IOU2,Nov 17 17:43:06.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Ethernet0/0, changed state to up",17,1,1,0
+2025-11-17 17:43:05.763071+00:00,iou2,28,IOU2,Nov 17 17:43:06.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Ethernet0/1, changed state to down",17,1,1,0
+2025-11-17 17:43:05.763481+00:00,iou2,29,IOU2,Nov 17 17:43:06.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Ethernet0/2, changed state to up",17,1,1,0
+2025-11-17 17:43:05.763481+00:00,iou2,30,IOU2,Nov 17 17:43:06.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Ethernet0/3, changed state to down",17,1,1,0
+2025-11-17 17:43:05.763481+00:00,iou2,31,IOU2,Nov 17 17:43:06.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Ethernet1/0, changed state to down",17,1,1,0
+2025-11-17 17:43:05.763574+00:00,iou2,32,IOU2,Nov 17 17:43:06.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Ethernet1/1, changed state to down",17,1,1,0
+2025-11-17 17:43:05.763988+00:00,iou2,33,IOU2,Nov 17 17:43:06.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Ethernet1/2, changed state to down",17,1,1,0
+2025-11-17 17:43:05.763988+00:00,iou2,34,IOU2,Nov 17 17:43:06.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Ethernet1/3, changed state to down",17,1,1,0
+2025-11-17 17:43:05.764081+00:00,iou2,35,IOU2,Nov 17 17:43:06.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial2/0, changed state to down",17,1,1,0
+2025-11-17 17:43:05.764081+00:00,iou2,36,IOU2,Nov 17 17:43:06.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial2/1, changed state to down",17,1,1,0
+2025-11-17 17:43:06.695559+00:00,iou1,37,IOU1,Nov 17 17:43:06.023,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial2/2, changed state to down",17,0,0,0
+2025-11-17 17:43:06.695559+00:00,iou1,38,IOU1,Nov 17 17:43:06.023,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial2/3, changed state to down",17,0,0,0
+2025-11-17 17:43:06.695559+00:00,iou1,39,IOU1,Nov 17 17:43:06.023,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial3/0, changed state to down",17,0,0,0
+2025-11-17 17:43:06.695559+00:00,iou1,40,IOU1,Nov 17 17:43:06.023,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial3/1, changed state to down",17,0,0,0
+2025-11-17 17:43:06.695559+00:00,iou1,41,IOU1,Nov 17 17:43:06.023,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial3/2, changed state to down",17,0,0,0
+2025-11-17 17:43:06.695559+00:00,iou1,42,IOU1,Nov 17 17:43:06.023,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial3/3, changed state to down",17,0,0,0
+2025-11-17 17:43:06.705451+00:00,iou2,37,IOU2,Nov 17 17:43:06.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial2/2, changed state to down",17,1,1,0
+2025-11-17 17:43:06.705451+00:00,iou2,38,IOU2,Nov 17 17:43:06.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial2/3, changed state to down",17,1,1,0
+2025-11-17 17:43:06.705451+00:00,iou2,39,IOU2,Nov 17 17:43:06.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial3/0, changed state to down",17,1,1,0
+2025-11-17 17:43:06.705451+00:00,iou2,40,IOU2,Nov 17 17:43:06.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial3/1, changed state to down",17,1,1,0
+2025-11-17 17:43:06.705451+00:00,iou2,41,IOU2,Nov 17 17:43:06.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial3/2, changed state to down",17,1,1,0
+2025-11-17 17:43:06.705451+00:00,iou2,42,IOU2,Nov 17 17:43:06.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial3/3, changed state to down",17,1,1,0
+2025-11-17 17:44:58.220763+00:00,r1,21,R1,Nov 17 17:44:57.823,%LINK-5-CHANGED,"Interface FastEthernet2/1, changed state to administratively down",17,2,2,2
+2025-11-17 17:44:58.220763+00:00,r1,22,R1,Nov 17 17:44:58.823,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet2/1, changed state to down",17,2,2,0
+2025-11-17 17:46:02.046967+00:00,r1,21,R1,Nov 17 17:46:01.755,%LINK-5-CHANGED,"Interface FastEthernet2/1, changed state to administratively down",17,2,2,2
+2025-11-17 17:46:02.046967+00:00,r1,22,R1,Nov 17 17:46:02.755,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet2/1, changed state to down",17,2,2,0
+2025-11-17 17:47:15.558004+00:00,r1,1,R1,Nov 17 17:47:10.887,%LINEPROTO-5-UPDOWN,"Line protocol on Interface VoIP-Null0, changed state to up",17,2,2,0
+2025-11-17 17:47:15.558004+00:00,r1,2,R1,Nov 17 17:47:10.891,%LINK-3-UPDOWN,"Interface FastEthernet0/0, changed state to up",17,2,2,1
+2025-11-17 17:47:15.558004+00:00,r1,3,R1,Nov 17 17:47:10.899,%LINK-3-UPDOWN,"Interface FastEthernet1/0, changed state to up",17,2,2,1
+2025-11-17 17:47:15.558004+00:00,r1,4,R1,Nov 17 17:47:10.903,%LINK-3-UPDOWN,"Interface FastEthernet2/0, changed state to up",17,2,2,1
+2025-11-17 17:47:15.558004+00:00,r1,5,R1,Nov 17 17:47:10.903,%LINK-3-UPDOWN,"Interface FastEthernet2/1, changed state to up",17,2,2,1
+2025-11-17 17:47:15.558004+00:00,r1,6,R1,Nov 17 17:47:11.895,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet0/0, changed state to up",17,2,2,0
+2025-11-17 17:47:15.558004+00:00,r1,7,R1,Nov 17 17:47:11.899,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet1/0, changed state to up",17,2,2,0
+2025-11-17 17:47:15.558004+00:00,r1,8,R1,Nov 17 17:47:11.943,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet2/0, changed state to up",17,2,2,0
+2025-11-17 17:47:15.558004+00:00,r1,9,R1,Nov 17 17:47:11.943,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet2/1, changed state to up",17,2,2,0
+2025-11-17 17:47:15.558004+00:00,r1,10,R1,Nov 17 17:47:12.083,%LINEPROTO-5-UPDOWN,"Line protocol on Interface NVI0, changed state to up",17,2,2,0
+2025-11-17 17:47:15.558004+00:00,r1,12,R1,Nov 17 17:47:16.099,%SYS-5-RESTART,System restarted --,17,2,2,5
+2025-11-17 17:47:15.558004+00:00,r1,17,R1,Nov 17 17:47:16.107,%SNMP-5-COLDSTART,SNMP agent on host R1 is undergoing a cold start,17,2,2,3
+2025-11-17 17:47:31.303765+00:00,r1,21,R1,Nov 17 17:47:30.131,%LINK-5-CHANGED,"Interface FastEthernet2/1, changed state to administratively down",17,2,2,2
+2025-11-17 17:47:31.303765+00:00,r1,22,R1,Nov 17 17:47:31.131,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet2/1, changed state to down",17,2,2,0
+2025-11-17 17:49:49.211930+00:00,r1,21,R1,Nov 17 17:49:48.759,%LINK-5-CHANGED,"Interface FastEthernet2/1, changed state to administratively down",17,2,2,2
+2025-11-17 17:49:49.211930+00:00,r1,22,R1,Nov 17 17:49:49.759,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet2/1, changed state to down",17,2,2,0
+2025-11-17 17:50:45.847577+00:00,r1,21,R1,Nov 17 17:50:45.459,%LINK-5-CHANGED,"Interface FastEthernet2/1, changed state to administratively down",17,2,2,2
+2025-11-17 17:50:45.847577+00:00,r1,22,R1,Nov 17 17:50:46.459,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet2/1, changed state to down",17,2,2,0
+2025-11-17 17:51:38.338290+00:00,r1,21,R1,Nov 17 17:51:37.199,%LINK-5-CHANGED,"Interface FastEthernet2/1, changed state to administratively down",17,2,2,2
+2025-11-17 17:51:38.338290+00:00,r1,22,R1,Nov 17 17:51:38.199,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet2/1, changed state to down",17,2,2,0
+2025-11-17 17:54:49.049966+00:00,r1,23,R1,Nov 17 17:54:48.535,%LINK-5-CHANGED,"Interface FastEthernet1/0, changed state to administratively down",17,2,2,2
+2025-11-17 17:54:49.049966+00:00,r1,24,R1,Nov 17 17:54:49.535,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet1/0, changed state to down",17,2,2,0
+2025-11-17 17:55:02.818971+00:00,r1,25,R1,Nov 17 17:55:02.307,%LINK-3-UPDOWN,"Interface FastEthernet1/0, changed state to up",17,2,2,1
+2025-11-17 17:55:02.818971+00:00,r1,26,R1,Nov 17 17:55:03.307,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet1/0, changed state to up",17,2,2,0
+2025-11-17 18:00:12.354830+00:00,r1,27,R1,Nov 17 18:00:11.823,%LINK-5-CHANGED,"Interface FastEthernet1/0, changed state to administratively down",18,2,2,2
+2025-11-17 18:00:12.354830+00:00,r1,28,R1,Nov 17 18:00:12.823,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet1/0, changed state to down",18,2,2,0
+2025-11-17 18:00:24.056219+00:00,r1,29,R1,Nov 17 18:00:23.515,%LINK-3-UPDOWN,"Interface FastEthernet1/0, changed state to up",18,2,2,1
+2025-11-17 18:00:24.056219+00:00,r1,30,R1,Nov 17 18:00:24.515,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet1/0, changed state to up",18,2,2,0
+2025-11-17 18:04:17.774498+00:00,r1,31,R1,Nov 17 18:04:17.231,%LINK-5-CHANGED,"Interface FastEthernet1/0, changed state to administratively down",18,2,2,2
+2025-11-17 18:04:17.774498+00:00,r1,32,R1,Nov 17 18:04:18.231,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet1/0, changed state to down",18,2,2,0
+2025-11-17 18:04:43.905801+00:00,r1,33,R1,Nov 17 18:04:43.371,%LINK-3-UPDOWN,"Interface FastEthernet1/0, changed state to up",18,2,2,1
+2025-11-17 18:04:43.905801+00:00,r1,34,R1,Nov 17 18:04:44.371,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet1/0, changed state to up",18,2,2,0
+2025-11-18 18:49:09.861039+00:00,r1,21,R1,Nov 18 18:49:08.315,%LINK-5-CHANGED,"Interface FastEthernet2/1, changed state to administratively down",18,2,2,2
+2025-11-18 18:49:09.861039+00:00,r1,22,R1,Nov 18 18:49:09.315,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet2/1, changed state to down",18,2,2,0
+2025-11-18 18:50:13.295876+00:00,r1,1,R1,Nov 18 18:50:08.223,%LINEPROTO-5-UPDOWN,"Line protocol on Interface VoIP-Null0, changed state to up",18,2,2,0
+2025-11-18 18:50:13.295876+00:00,r1,2,R1,Nov 18 18:50:08.227,%LINK-3-UPDOWN,"Interface FastEthernet0/0, changed state to up",18,2,2,1
+2025-11-18 18:50:13.295876+00:00,r1,3,R1,Nov 18 18:50:08.235,%LINK-3-UPDOWN,"Interface FastEthernet1/0, changed state to up",18,2,2,1
+2025-11-18 18:50:13.295876+00:00,r1,4,R1,Nov 18 18:50:08.239,%LINK-3-UPDOWN,"Interface FastEthernet2/0, changed state to up",18,2,2,1
+2025-11-18 18:50:13.295876+00:00,r1,5,R1,Nov 18 18:50:08.239,%LINK-3-UPDOWN,"Interface FastEthernet2/1, changed state to up",18,2,2,1
+2025-11-18 18:50:13.295876+00:00,r1,6,R1,Nov 18 18:50:09.239,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet0/0, changed state to up",18,2,2,0
+2025-11-18 18:50:13.295876+00:00,r1,7,R1,Nov 18 18:50:09.239,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet1/0, changed state to up",18,2,2,0
+2025-11-18 18:50:13.295876+00:00,r1,8,R1,Nov 18 18:50:09.239,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet2/0, changed state to up",18,2,2,0
+2025-11-18 18:50:13.295876+00:00,r1,9,R1,Nov 18 18:50:09.243,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet2/1, changed state to up",18,2,2,0
+2025-11-18 18:50:13.295876+00:00,r1,10,R1,Nov 18 18:50:09.391,%LINEPROTO-5-UPDOWN,"Line protocol on Interface NVI0, changed state to up",18,2,2,0
+2025-11-18 18:50:13.295876+00:00,r1,12,R1,Nov 18 18:50:12.899,%SYS-5-RESTART,System restarted --,18,2,2,5
+2025-11-18 18:50:13.295876+00:00,r1,17,R1,Nov 18 18:50:12.907,%SNMP-5-COLDSTART,SNMP agent on host R1 is undergoing a cold start,18,2,2,3
+2025-11-18 18:50:16.547831+00:00,r1,21,R1,Nov 18 18:50:14.507,%LINK-5-CHANGED,"Interface FastEthernet2/1, changed state to administratively down",18,2,2,2
+2025-11-18 18:50:16.547831+00:00,r1,22,R1,Nov 18 18:50:15.507,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet2/1, changed state to down",18,2,2,0
+2025-11-19 18:53:02.365647+00:00,r1,21,R1,Nov 19 18:53:01.871,%LINK-5-CHANGED,"Interface FastEthernet2/1, changed state to administratively down",18,2,2,2
+2025-11-19 18:53:02.365647+00:00,r1,22,R1,Nov 19 18:53:02.871,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet2/1, changed state to down",18,2,2,0
+2025-11-19 18:53:44.173975+00:00,r1,21,R1,Nov 19 18:53:43.491,%LINK-5-CHANGED,"Interface FastEthernet2/1, changed state to administratively down",18,2,2,2
+2025-11-19 18:53:44.173975+00:00,r1,22,R1,Nov 19 18:53:44.491,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet2/1, changed state to down",18,2,2,0
+2025-11-19 18:55:00.379247+00:00,iou1,37,IOU1,Nov 19 18:55:00.027,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial2/2, changed state to down",18,0,0,0
+2025-11-19 18:55:00.379247+00:00,iou1,38,IOU1,Nov 19 18:55:00.027,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial2/3, changed state to down",18,0,0,0
+2025-11-19 18:55:00.379247+00:00,iou1,39,IOU1,Nov 19 18:55:00.027,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial3/0, changed state to down",18,0,0,0
+2025-11-19 18:55:00.379247+00:00,iou1,40,IOU1,Nov 19 18:55:00.027,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial3/1, changed state to down",18,0,0,0
+2025-11-19 18:55:00.379247+00:00,iou1,41,IOU1,Nov 19 18:55:00.027,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial3/2, changed state to down",18,0,0,0
+2025-11-19 18:55:00.379247+00:00,iou1,42,IOU1,Nov 19 18:55:00.027,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial3/3, changed state to down",18,0,0,0
+2025-11-19 18:55:01.307362+00:00,r1,21,R1,Nov 19 18:55:00.731,%LINK-5-CHANGED,"Interface FastEthernet2/1, changed state to administratively down",18,2,2,2
+2025-11-19 18:55:01.307362+00:00,r1,22,R1,Nov 19 18:55:01.731,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet2/1, changed state to down",18,2,2,0
+2025-11-19 18:56:04.587246+00:00,r1,21,R1,Nov 19 18:56:04.487,%LINK-5-CHANGED,"Interface FastEthernet2/1, changed state to administratively down",18,2,2,2
+2025-11-19 18:56:04.587246+00:00,r1,22,R1,Nov 19 18:56:05.487,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet2/1, changed state to down",18,2,2,0
+2025-11-19 18:57:06.363128+00:00,r1,21,R1,Nov 19 18:57:05.735,%LINK-5-CHANGED,"Interface FastEthernet2/1, changed state to administratively down",18,2,2,2
+2025-11-19 18:57:06.363128+00:00,r1,22,R1,Nov 19 18:57:06.735,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet2/1, changed state to down",18,2,2,0
+2025-11-20 01:43:59.278835+00:00,r1,21,R1,Nov 20 01:43:57.699,%LINK-5-CHANGED,"Interface FastEthernet2/1, changed state to administratively down",1,2,2,2
+2025-11-20 01:43:59.278835+00:00,r1,22,R1,Nov 20 01:43:58.699,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet2/1, changed state to down",1,2,2,0
+2025-11-20 01:44:46.463306+00:00,r1,21,R1,Nov 20 01:44:44.959,%LINK-5-CHANGED,"Interface FastEthernet2/1, changed state to administratively down",1,2,2,2
+2025-11-20 01:44:46.463306+00:00,r1,22,R1,Nov 20 01:44:45.959,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet2/1, changed state to down",1,2,2,0
+2025-11-20 01:44:54.675405+00:00,iou1,37,IOU1,Nov 20 01:44:54.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial2/2, changed state to down",1,0,0,0
+2025-11-20 01:44:54.675405+00:00,iou1,38,IOU1,Nov 20 01:44:54.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial2/3, changed state to down",1,0,0,0
+2025-11-20 01:44:54.675405+00:00,iou1,39,IOU1,Nov 20 01:44:54.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial3/0, changed state to down",1,0,0,0
+2025-11-20 01:44:54.675405+00:00,iou1,40,IOU1,Nov 20 01:44:54.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial3/1, changed state to down",1,0,0,0
+2025-11-20 01:44:54.675405+00:00,iou1,41,IOU1,Nov 20 01:44:54.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial3/2, changed state to down",1,0,0,0
+2025-11-20 01:44:54.675405+00:00,iou1,42,IOU1,Nov 20 01:44:54.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial3/3, changed state to down",1,0,0,0
+2025-11-20 12:36:52.954142+00:00,r1,21,R1,Nov 20 12:36:53.359,%LINK-5-CHANGED,"Interface FastEthernet2/1, changed state to administratively down",12,2,2,2
+2025-11-20 12:36:52.954142+00:00,r1,22,R1,Nov 20 12:36:54.359,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet2/1, changed state to down",12,2,2,0
+2025-11-20 12:37:32.847581+00:00,r1,21,R1,Nov 20 12:37:33.331,%LINK-5-CHANGED,"Interface FastEthernet2/1, changed state to administratively down",12,2,2,2
+2025-11-20 12:37:32.847581+00:00,r1,22,R1,Nov 20 12:37:34.331,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet2/1, changed state to down",12,2,2,0
+2025-11-20 12:38:15.957141+00:00,r1,1,R1,Nov 20 12:38:10.403,%LINEPROTO-5-UPDOWN,"Line protocol on Interface VoIP-Null0, changed state to up",12,2,2,0
+2025-11-20 12:38:15.957141+00:00,r1,2,R1,Nov 20 12:38:10.407,%LINK-3-UPDOWN,"Interface FastEthernet0/0, changed state to up",12,2,2,1
+2025-11-20 12:38:15.957141+00:00,r1,3,R1,Nov 20 12:38:10.415,%LINK-3-UPDOWN,"Interface FastEthernet1/0, changed state to up",12,2,2,1
+2025-11-20 12:38:15.957141+00:00,r1,4,R1,Nov 20 12:38:10.419,%LINK-3-UPDOWN,"Interface FastEthernet2/0, changed state to up",12,2,2,1
+2025-11-20 12:38:15.957141+00:00,r1,5,R1,Nov 20 12:38:10.419,%LINK-3-UPDOWN,"Interface FastEthernet2/1, changed state to up",12,2,2,1
+2025-11-20 12:38:15.957141+00:00,r1,6,R1,Nov 20 12:38:11.407,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet0/0, changed state to up",12,2,2,0
+2025-11-20 12:38:15.957141+00:00,r1,7,R1,Nov 20 12:38:11.415,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet1/0, changed state to up",12,2,2,0
+2025-11-20 12:38:15.957141+00:00,r1,8,R1,Nov 20 12:38:11.419,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet2/0, changed state to up",12,2,2,0
+2025-11-20 12:38:15.957141+00:00,r1,9,R1,Nov 20 12:38:11.423,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet2/1, changed state to up",12,2,2,0
+2025-11-20 12:38:15.957141+00:00,r1,10,R1,Nov 20 12:38:11.627,%LINEPROTO-5-UPDOWN,"Line protocol on Interface NVI0, changed state to up",12,2,2,0
+2025-11-20 12:38:15.957141+00:00,r1,12,R1,Nov 20 12:38:16.895,%SYS-5-RESTART,System restarted --,12,2,2,5
+2025-11-20 12:38:15.957141+00:00,r1,17,R1,Nov 20 12:38:16.903,%SNMP-5-COLDSTART,SNMP agent on host R1 is undergoing a cold start,12,2,2,3
+2025-11-20 12:38:19.214610+00:00,r1,21,R1,Nov 20 12:38:18.431,%LINK-5-CHANGED,"Interface FastEthernet2/1, changed state to administratively down",12,2,2,2
+2025-11-20 12:38:19.214610+00:00,r1,22,R1,Nov 20 12:38:19.431,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet2/1, changed state to down",12,2,2,0
+2025-11-20 12:38:27.084774+00:00,iou2,37,IOU2,Nov 20 12:38:27.007,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial2/2, changed state to down",12,1,1,0
+2025-11-20 12:38:27.084774+00:00,iou2,38,IOU2,Nov 20 12:38:27.007,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial2/3, changed state to down",12,1,1,0
+2025-11-20 12:38:27.084774+00:00,iou2,39,IOU2,Nov 20 12:38:27.007,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial3/0, changed state to down",12,1,1,0
+2025-11-20 12:38:27.084774+00:00,iou2,40,IOU2,Nov 20 12:38:27.007,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial3/1, changed state to down",12,1,1,0
+2025-11-20 12:38:27.084774+00:00,iou2,41,IOU2,Nov 20 12:38:27.007,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial3/2, changed state to down",12,1,1,0
+2025-11-20 12:38:27.084774+00:00,iou2,42,IOU2,Nov 20 12:38:27.007,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial3/3, changed state to down",12,1,1,0
+2025-11-20 12:38:27.095061+00:00,iou1,37,IOU1,Nov 20 12:38:27.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial2/2, changed state to down",12,0,0,0
+2025-11-20 12:38:27.095061+00:00,iou1,38,IOU1,Nov 20 12:38:27.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial2/3, changed state to down",12,0,0,0
+2025-11-20 12:38:27.095061+00:00,iou1,39,IOU1,Nov 20 12:38:27.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial3/0, changed state to down",12,0,0,0
+2025-11-20 12:38:27.095061+00:00,iou1,40,IOU1,Nov 20 12:38:27.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial3/1, changed state to down",12,0,0,0
+2025-11-20 12:38:27.095061+00:00,iou1,41,IOU1,Nov 20 12:38:27.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial3/2, changed state to down",12,0,0,0
+2025-11-20 12:38:27.095061+00:00,iou1,42,IOU1,Nov 20 12:38:27.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial3/3, changed state to down",12,0,0,0
+2025-11-21 06:44:28.194478+00:00,r1,21,R1,Nov 21 06:44:28.495,%LINK-5-CHANGED,"Interface FastEthernet2/1, changed state to administratively down",6,2,2,2
+2025-11-21 06:44:28.204670+00:00,r1,22,R1,Nov 21 06:44:29.495,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet2/1, changed state to down",6,2,2,0
+2025-11-21 06:45:19.236207+00:00,r1,1,R1,Nov 21 06:45:18.715,%LINEPROTO-5-UPDOWN,"Line protocol on Interface VoIP-Null0, changed state to up",6,2,2,0
+2025-11-21 06:45:19.236207+00:00,r1,2,R1,Nov 21 06:45:18.719,%LINK-3-UPDOWN,"Interface FastEthernet0/0, changed state to up",6,2,2,1
+2025-11-21 06:45:19.236207+00:00,r1,3,R1,Nov 21 06:45:18.727,%LINK-3-UPDOWN,"Interface FastEthernet1/0, changed state to up",6,2,2,1
+2025-11-21 06:45:19.236207+00:00,r1,4,R1,Nov 21 06:45:18.731,%LINK-3-UPDOWN,"Interface FastEthernet2/0, changed state to up",6,2,2,1
+2025-11-21 06:45:19.236207+00:00,r1,5,R1,Nov 21 06:45:18.731,%LINK-3-UPDOWN,"Interface FastEthernet2/1, changed state to up",6,2,2,1
+2025-11-21 06:45:19.236207+00:00,r1,6,R1,Nov 21 06:45:19.855,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet0/0, changed state to up",6,2,2,0
+2025-11-21 06:45:19.236207+00:00,r1,7,R1,Nov 21 06:45:19.855,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet1/0, changed state to up",6,2,2,0
+2025-11-21 06:45:19.236207+00:00,r1,8,R1,Nov 21 06:45:19.859,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet2/0, changed state to up",6,2,2,0
+2025-11-21 06:45:19.236207+00:00,r1,9,R1,Nov 21 06:45:19.859,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet2/1, changed state to up",6,2,2,0
+2025-11-21 06:45:19.236207+00:00,r1,10,R1,Nov 21 06:45:19.971,%LINEPROTO-5-UPDOWN,"Line protocol on Interface NVI0, changed state to up",6,2,2,0
+2025-11-21 06:45:19.236207+00:00,r1,12,R1,Nov 21 06:45:20.675,%SYS-5-RESTART,System restarted --,6,2,2,5
+2025-11-21 06:45:19.236207+00:00,r1,17,R1,Nov 21 06:45:20.679,%SNMP-5-COLDSTART,SNMP agent on host R1 is undergoing a cold start,6,2,2,3
+2025-11-21 06:45:21.812894+00:00,r1,21,R1,Nov 21 06:45:22.315,%LINK-5-CHANGED,"Interface FastEthernet2/1, changed state to administratively down",6,2,2,2
+2025-11-21 06:45:21.812894+00:00,r1,22,R1,Nov 21 06:45:23.315,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet2/1, changed state to down",6,2,2,0
+2025-11-21 06:46:41.144068+00:00,r1,21,R1,Nov 21 06:46:41.059,%LINK-5-CHANGED,"Interface FastEthernet2/1, changed state to administratively down",6,2,2,2
+2025-11-21 06:46:41.144068+00:00,r1,22,R1,Nov 21 06:46:42.059,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet2/1, changed state to down",6,2,2,0
+2025-11-21 10:06:55.071402+00:00,r1,21,R1,Nov 21 10:06:54.871,%LINK-5-CHANGED,"Interface FastEthernet2/1, changed state to administratively down",10,2,2,2
+2025-11-21 10:06:55.071402+00:00,r1,22,R1,Nov 21 10:06:55.871,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet2/1, changed state to down",10,2,2,0
+2025-11-21 10:07:45.689179+00:00,r1,21,R1,Nov 21 10:07:44.631,%LINK-5-CHANGED,"Interface FastEthernet2/1, changed state to administratively down",10,2,2,2
+2025-11-21 10:07:45.689179+00:00,r1,22,R1,Nov 21 10:07:45.631,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet2/1, changed state to down",10,2,2,0
+2025-11-21 10:07:51.460485+00:00,iou1,24,IOU1,Nov 21 10:07:51.011,%LINK-5-CHANGED,"Interface Serial3/1, changed state to administratively down",10,0,0,2
+2025-11-21 10:07:51.460485+00:00,iou1,25,IOU1,Nov 21 10:07:51.011,%LINK-5-CHANGED,"Interface Serial3/2, changed state to administratively down",10,0,0,2
+2025-11-21 10:07:51.460485+00:00,iou1,26,IOU1,Nov 21 10:07:51.011,%LINK-5-CHANGED,"Interface Serial3/3, changed state to administratively down",10,0,0,2
+2025-11-21 10:07:51.460485+00:00,iou1,27,IOU1,Nov 21 10:07:52.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Ethernet0/0, changed state to up",10,0,0,0
+2025-11-21 10:07:51.460485+00:00,iou1,28,IOU1,Nov 21 10:07:52.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Ethernet0/1, changed state to up",10,0,0,0
+2025-11-21 10:07:51.460485+00:00,iou1,29,IOU1,Nov 21 10:07:52.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Ethernet0/2, changed state to up",10,0,0,0
+2025-11-21 10:07:51.460485+00:00,iou1,30,IOU1,Nov 21 10:07:52.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Ethernet0/3, changed state to down",10,0,0,0
+2025-11-21 10:07:51.460485+00:00,iou1,31,IOU1,Nov 21 10:07:52.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Ethernet1/0, changed state to down",10,0,0,0
+2025-11-21 10:07:51.460485+00:00,iou1,32,IOU1,Nov 21 10:07:52.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Ethernet1/1, changed state to down",10,0,0,0
+2025-11-21 10:07:51.460485+00:00,iou1,33,IOU1,Nov 21 10:07:52.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Ethernet1/2, changed state to down",10,0,0,0
+2025-11-21 10:07:51.464997+00:00,iou1,34,IOU1,Nov 21 10:07:52.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Ethernet1/3, changed state to down",10,0,0,0
+2025-11-21 10:07:51.464997+00:00,iou1,35,IOU1,Nov 21 10:07:52.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial2/0, changed state to down",10,0,0,0
+2025-11-21 10:07:51.464997+00:00,iou1,36,IOU1,Nov 21 10:07:52.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial2/1, changed state to down",10,0,0,0
+2025-11-21 10:07:51.464997+00:00,iou1,37,IOU1,Nov 21 10:07:52.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial2/2, changed state to down",10,0,0,0
+2025-11-21 10:07:51.464997+00:00,iou1,38,IOU1,Nov 21 10:07:52.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial2/3, changed state to down",10,0,0,0
+2025-11-21 10:07:51.464997+00:00,iou1,39,IOU1,Nov 21 10:07:52.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial3/0, changed state to down",10,0,0,0
+2025-11-21 10:07:51.464997+00:00,iou1,40,IOU1,Nov 21 10:07:52.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial3/1, changed state to down",10,0,0,0
+2025-11-21 10:07:51.464997+00:00,iou1,41,IOU1,Nov 21 10:07:52.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial3/2, changed state to down",10,0,0,0
+2025-11-21 10:07:51.464997+00:00,iou1,42,IOU1,Nov 21 10:07:52.015,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial3/3, changed state to down",10,0,0,0
+2025-11-21 10:07:52.460538+00:00,iou2,37,IOU2,Nov 21 10:07:52.019,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial2/2, changed state to down",10,1,1,0
+2025-11-21 10:07:52.460538+00:00,iou2,38,IOU2,Nov 21 10:07:52.019,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial2/3, changed state to down",10,1,1,0
+2025-11-21 10:07:52.460538+00:00,iou2,39,IOU2,Nov 21 10:07:52.019,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial3/0, changed state to down",10,1,1,0
+2025-11-21 10:07:52.460538+00:00,iou2,40,IOU2,Nov 21 10:07:52.019,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial3/1, changed state to down",10,1,1,0
+2025-11-21 10:07:52.460538+00:00,iou2,41,IOU2,Nov 21 10:07:52.019,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial3/2, changed state to down",10,1,1,0
+2025-11-21 10:07:52.460538+00:00,iou2,42,IOU2,Nov 21 10:07:52.019,%LINEPROTO-5-UPDOWN,"Line protocol on Interface Serial3/3, changed state to down",10,1,1,0
+2025-11-26 06:21:35.866892+00:00,r1,21,R1,Nov 26 06:21:35.407,%LINK-5-CHANGED,"Interface FastEthernet2/1, changed state to administratively down",6,2,2,2
+2025-11-26 06:21:35.866892+00:00,r1,22,R1,Nov 26 06:21:36.407,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet2/1, changed state to down",6,2,2,0
+2025-11-26 06:39:24.918526+00:00,r1,21,R1,Nov 26 06:39:23.359,%LINK-5-CHANGED,"Interface FastEthernet2/1, changed state to administratively down",6,2,2,2
+2025-11-26 06:39:24.918526+00:00,r1,22,R1,Nov 26 06:39:24.359,%LINEPROTO-5-UPDOWN,"Line protocol on Interface FastEthernet2/1, changed state to down",6,2,2,0

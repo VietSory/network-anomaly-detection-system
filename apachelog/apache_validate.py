@@ -28,10 +28,10 @@ def parse_log_line(log_line: str) -> dict:
 
 # Load model và các thành phần
 def load_components():
-    autoencoder = load_model('./model/autoencoder_model.keras')
-    scaler = joblib.load('./model/scaler.pkl')
-    label_encoders = joblib.load('./model/label_encoders.pkl')
-    threshold = joblib.load('./model/reconstruction_threshold.pkl')
+    autoencoder = load_model('/home/viet/Logs-Anomaly-Detection/model/autoencoder_model.keras')
+    scaler = joblib.load('/home/viet/Logs-Anomaly-Detection/model/scaler.pkl')
+    label_encoders = joblib.load('/home/viet/Logs-Anomaly-Detection/model/label_encoders.pkl')
+    threshold = joblib.load('/home/viet/Logs-Anomaly-Detection/model/reconstruction_threshold.pkl')
     return autoencoder, scaler, label_encoders, threshold
 
 # Xử lý DataFrame chứa log đã parse

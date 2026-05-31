@@ -30,10 +30,10 @@ def parse_log_line(log_line: str) -> dict:
 
 # Load model và các thành phần
 def load_components():
-    autoencoder = load_model('model/autoencoder_model.keras')
-    scaler = joblib.load('model/scaler.pkl')
-    label_encoders = joblib.load('model/label_encoders.pkl')
-    threshold = joblib.load('model/reconstruction_threshold.pkl')
+    autoencoder = load_model('/home/viet/Logs-Anomaly-Detection/model/autoencoder_model.keras')
+    scaler = joblib.load('/home/viet/Logs-Anomaly-Detection/model/scaler.pkl')
+    label_encoders = joblib.load('/home/viet/Logs-Anomaly-Detection/model/label_encoders.pkl')
+    threshold = joblib.load('/home/viet/Logs-Anomaly-Detection/model/reconstruction_threshold.pkl')
     return autoencoder, scaler, label_encoders, threshold
 
 # Xử lý DataFrame chứa log đã parse
@@ -86,11 +86,11 @@ def convert_raw_logs_to_dataframe(raw_logs: list) -> pd.DataFrame:
 # Hàm giám sát real-time (đã sửa để gọi send_alert_email)
 def realtime_monitor(log_path):
     autoencoder, scaler, label_encoders, threshold = load_components()
-    
+    threshold = 0.00010
     # Cấu hình email
-    SENDER_EMAIL = "@vku.udn.vn"  # Thay bằng email của bạn
+    SENDER_EMAIL = "vietpno3@gmail.com"  # Thay bằng email của bạn
     SENDER_PASSWORD = ""  # Thay bằng Mật khẩu ứng dụng
-    RECIPIENT_EMAIL = "@gmail.com"  # Thay bằng email người nhận
+    RECIPIENT_EMAIL = "nampno3@gmail.com"  # Thay bằng email người nhận
     
     print("Đang giám sát log Apache real-time...")
 
@@ -119,5 +119,5 @@ def realtime_monitor(log_path):
 #192.168.139.30 - - [14/May/2025:04:15:00 +0700] "POST /zabbix/index.php HTTP/1.1" 401 512 "http://192.168.137.30/zabbix/zabbix.php?action=script.list" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.0.0 Safari/537.36 Edg/136.0.0.0"
 
 if __name__ == '__main__':
-    log_file_path = r"D:\Persional Projects\Deep Learning Unsupervised Anomaly Detection Model\data\access.log"
+    log_file_path = r"/home/viet/apachelog/all_access.log"
     realtime_monitor(log_file_path)
